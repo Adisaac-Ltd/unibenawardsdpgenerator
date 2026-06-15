@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UNIBEN AWARDS DP/Flyer Generator</title>
+    <title>AWARDS DP/Flyer Generator</title>
     <style>
         * {
             margin: 0;
@@ -367,7 +367,7 @@
 <body>
     <div class="container">
         <div class="header">
-            <h1><span>🎨</span> UNIBEN AWARDS DP/Flyer Generator</h1>
+            <h1><span>🎨</span>AWARDS DP/Flyer Generator</h1>
             <p>Create your personalized Nomination flyer in seconds <span>✨</span></p>
         </div>
 
@@ -555,7 +555,7 @@
             tempCtx.fillStyle = 'rgba(255, 215, 0, 0.2)';
             tempCtx.font = 'bold 60px Georgia';
             tempCtx.textAlign = 'center';
-            tempCtx.fillText('UNIBEN AWARDS', CONFIG.canvasWidth / 2, 150);
+            tempCtx.fillText('AWARDS', CONFIG.canvasWidth / 2, 150);
 
             baseImage = new Image();
             baseImage.crossOrigin = 'anonymous';
@@ -696,7 +696,7 @@
             try {
                 const link = document.createElement('a');
                 const timestamp = new Date().getTime();
-                link.download = 'uniben_award_nomination_' + timestamp + '.png';
+                link.download = 'bamssa_award_nomination_' + timestamp + '.png';
                 link.href = canvas.toDataURL('image/png');
                 link.click();
                 showStatus('Image downloaded successfully! 💾✅', 'success');
