@@ -492,11 +492,11 @@
           </div>
 
           <div class="input-group">
-            <label for="quote">Faculty/Department</label>
+            <label for="quote">Department</label>
             <input
               type="text"
               id="quote"
-              placeholder="e.g., Faculty of Engineering"
+              placeholder="e.g., Department of Anatomy"
               value=""
             />
           </div>
@@ -829,7 +829,7 @@
 
           drawText(jobTitleInput.value || "Your Role", CONFIG.text.role);
 
-          drawText(quoteInput.value || "Your Faculty", CONFIG.text.quote);
+          drawText(quoteInput.value || "Your Department", CONFIG.text.quote);
         } catch (error) {
           console.error("Error drawing canvas:", error);
           showStatus(
